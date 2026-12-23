@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Kassova insights</title>
+    <link>https://kassova.com/insights/</link>
+    <atom:link href="https://kassova.com/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Plain, sourced notes on multi-entity books, the close, cash, records and controls.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 22 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Audit readiness: keep the evidence on the figure</title>
+      <link>https://kassova.com/insights/audit-readiness-evidence-on-the-figure/</link>
+      <guid isPermaLink="true">https://kassova.com/insights/audit-readiness-evidence-on-the-figure/</guid>
+      <description>An auditor asks where a number came from. Being ready means the answer is one step away, not a search through folders and inboxes.</description>
+      <category>Close and control</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Budget against actual for a family office</title>
+      <link>https://kassova.com/insights/budget-versus-actual-for-family-offices/</link>
+      <guid isPermaLink="true">https://kassova.com/insights/budget-versus-actual-for-family-offices/</guid>
+      <description>How to set budgets per entity, compare them with posted actuals, and explain variances without pasting numbers between spreadsheets.</description>
+      <category>Planning</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A client view that shows progress without amounts</title>
+      <link>https://kassova.com/insights/client-view-without-amounts/</link>
+      <guid isPermaLink="true">https://kassova.com/insights/client-view-without-amounts/</guid>
+      <description>Not everyone who needs to know where things stand needs to see the figures. Why a status-only role is useful, and what it should show.</description>
+      <category>Security</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A compliance calendar for a family with many entities</title>
+      <link>https://kassova.com/insights/compliance-calendar-for-multi-entity-families/</link>
+      <guid isPermaLink="true">https://kassova.com/insights/compliance-calendar-for-multi-entity-families/</guid>
+      <description>Filings and deadlines multiply with each entity. How to build a calendar that has an owner for every date, and what to put on it first.</description>
+      <category>Records and compliance</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Building a daily cash position across banks and entities</title>
+      <link>https://kassova.com/insights/daily-cash-position-across-banks/</link>
+      <guid isPermaLink="true">https://kassova.com/insights/daily-cash-position-across-banks/</guid>
+      <description>What a reliable daily cash view needs: every account, a known source for each balance, and an honest label when a source is late.</description>
+      <category>Treasury</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How long should a family office keep its records?</title>
+      <link>https://kassova.com/insights/how-long-to-keep-records/</link>
+      <guid isPermaLink="true">https://kassova.com/insights/how-long-to-keep-records/</guid>
+      <description>The IRS periods of limitations, applied to the records of a family office with many entities, and why a retention policy beats keeping everything.</description>
+      <category>Records and compliance</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Intercompany balances that tie out</title>
+      <link>https://kassova.com/insights/intercompany-balances-that-tie-out/</link>
+      <guid isPermaLink="true">https://kassova.com/insights/intercompany-balances-that-tie-out/</guid>
+      <description>When one entity owes another, both books must agree. A practical way to record, match and clear intercompany balances before you consolidate.</description>
+      <category>Close and control</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>K-1s and estimated taxes when a family holds many entities</title>
+      <link>https://kassova.com/insights/k1s-and-estimated-taxes-across-entities/</link>
+      <guid isPermaLink="true">https://kassova.com/insights/k1s-and-estimated-taxes-across-entities/</guid>
+      <description>Partnership returns, Schedule K-1s and quarterly estimates depend on each other. A plain guide to the sequence and where it usually breaks.</description>
+      <category>Records and compliance</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Maker and checker for small finance teams</title>
+      <link>https://kassova.com/insights/maker-checker-for-small-teams/</link>
+      <guid isPermaLink="true">https://kassova.com/insights/maker-checker-for-small-teams/</guid>
+      <description>Segregation of duties sounds like a big-company control. Here is how a two- or three-person office can apply it without slowing down.</description>
+      <category>Close and control</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A month-end close checklist for many entities</title>
+      <link>https://kassova.com/insights/multi-entity-month-end-close-checklist/</link>
+      <guid isPermaLink="true">https://kassova.com/insights/multi-entity-month-end-close-checklist/</guid>
+      <description>A practical order of work for closing the books of several entities at once, and the evidence each step should leave behind.</description>
+      <category>Close and control</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Separate by design: keeping each client&apos;s books apart</title>
+      <link>https://kassova.com/insights/separate-by-design-client-data/</link>
+      <guid isPermaLink="true">https://kassova.com/insights/separate-by-design-client-data/</guid>
+      <description>If you keep books for several families, separation must hold even when software makes a mistake. What database-level separation means in practice.</description>
+      <category>Security</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The silent failure: stale bank and custodian feeds</title>
+      <link>https://kassova.com/insights/stale-data-feeds-and-feed-health/</link>
+      <guid isPermaLink="true">https://kassova.com/insights/stale-data-feeds-and-feed-health/</guid>
+      <description>A feed that stops without telling anyone is worse than no feed. How to make data freshness visible so stale figures are named as stale.</description>
+      <category>Treasury</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Keeping track of illiquid holdings and their valuations</title>
+      <link>https://kassova.com/insights/valuing-illiquid-holdings/</link>
+      <guid isPermaLink="true">https://kassova.com/insights/valuing-illiquid-holdings/</guid>
+      <description>Property, private funds and loans have no daily price. How to record their valuations with a date, a basis and a source so the picture stays honest.</description>
+      <category>Assets</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Why your books need exact decimals, not floating point</title>
+      <link>https://kassova.com/insights/why-exact-decimals-matter/</link>
+      <guid isPermaLink="true">https://kassova.com/insights/why-exact-decimals-matter/</guid>
+      <description>Binary floating point cannot hold most cent amounts exactly. Here is why that matters when totals must tie out, and what exact decimals change.</description>
+      <category>Treasury</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
